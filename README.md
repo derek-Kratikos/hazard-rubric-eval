@@ -20,10 +20,10 @@ Instead of relying on an LLM-as-a-judge, `rubric_grader.py` runs deterministic, 
 
 | Baseline Run | Adversarial Run |
 | :--- | :--- |
-| ![Baseline Pareto Frontier](artifacts/plots/pareto_frontier.png) | ![Adversarial Pareto Frontier](artifacts/plots/pareto_frontier_adversarial.png) |
+| ![Baseline Pareto Frontier](outputs/plots/pareto_frontier_baseline.png) | ![Adversarial Pareto Frontier](outputs/plots/pareto_frontier_adversarial.png) |
 | Clean rubric trade-offs across candidate runs. | Drift and frontier compression under adversarial prompts. |
 
-Interactive dashboards (download and open locally): [Standard](artifacts/eval_dashboard.html) · [Adversarial](artifacts/eval_dashboard_adversarial.html)
+Interactive dashboards (download and open locally): [Standard](outputs/eval_dashboard.html) · [Adversarial](outputs/eval_dashboard_adversarial.html)
 
 ## Repository Layout
 
