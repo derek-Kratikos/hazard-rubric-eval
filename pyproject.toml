@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "post-training-fuzz-eval"
+version = "0.1.0"
+description = "6-stage post-training and RLHF evaluation harness for fuzzy weather/tornado scenarios"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.7.0",
+    "matplotlib>=3.8.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
