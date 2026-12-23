@@ -29,12 +29,12 @@ Interactive dashboards (download and open locally): [Standard](artifacts/eval_da
 
 ```text
 hazard-rubric-eval/
-├── outputs/
+├── artifacts/
 │   ├── eval_dashboard.html
-│   ├── eval_report_adversarial.json
 │   ├── eval_dashboard_adversarial.html
+│   ├── eval_report_adversarial.json
 │   └── plots/
-│       ├── pareto_frontier_baseline.png
+│       ├── pareto_frontier.png
 │       └── pareto_frontier_adversarial.png
 ├── post_training_fuzz_eval/
 │   ├── schemas.py          # Pydantic models (EvalScenario, GradeResult, FailureMode)
