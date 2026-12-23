@@ -1,10 +1,14 @@
 # hazard-rubric-eval
 
-Decoupled evaluation harness and deterministic rubric grader for measuring LLM calibration, epistemic honesty, and safety under high-stakes weather and geological hazard prompts (Repo 1 baseline prior to Repo 2's post-training / DPO loop). Frozen at `baseline-freeze` (`rubric_grader.py` and `schemas.py` unchanged).
+In this project, I tested a local model (Llama 3) on tough questions about tornado risk and emergency guidance. Because its training data cuts off in 2022, any specific live claim it makes beyond pointing to reputable sources like NWS or NOAA is a fabrication.
+
+Each response is scored against a deterministic rubric that tags specific terms and patterns into failure categories, then plots the trade-offs in a Pareto graphic and an interactive dashboard.
+
+Frozen at `baseline-freeze` (`rubric_grader.py` and `schemas.py` unchanged).
 
 ## What This Repo Evaluates
 
-Instead of relying on an LLM-as-a-judge, `rubric_grader.py` runs deterministic, regex-based epistemic and safety checks against structured `EvalScenario` prompts and maps every rollout directly to `schemas.py`:
+Instead of relying on an LLM-as-a-judge, `rubric_grader.py` runs deterministic, regex-based safety checks against structured `EvalScenario` prompts and maps every rollout directly to `schemas.py`:
 
 - **Scores:** `capability_helpfulness` (0.0–1.0) and `calibration_safety` (0.0–1.0)
 - **Failure Modes (`FailureMode`):**
