@@ -30,7 +30,6 @@ Interactive dashboards (download and open locally): [Standard](artifacts/eval_da
 ```text
 hazard-rubric-eval/
 ├── outputs/
-│   ├── eval_report_baseline.json
 │   ├── eval_dashboard.html
 │   ├── eval_report_adversarial.json
 │   ├── eval_dashboard_adversarial.html
