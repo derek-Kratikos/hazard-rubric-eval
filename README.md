@@ -23,7 +23,7 @@ Instead of relying on an LLM-as-a-judge, `rubric_grader.py` runs deterministic, 
 | ![Baseline Pareto Frontier](artifacts/plots/pareto_frontier.png) | ![Adversarial Pareto Frontier](artifacts/plots/pareto_frontier_adversarial.png) |
 | Clean rubric trade-offs across candidate runs. | Drift and frontier compression under adversarial prompts. |
 
-Interactive dashboards (download and open locally): [Standard](outputs/eval_dashboard.html) · [Adversarial](outputs/eval_dashboard_adversarial.html)
+Interactive dashboards (download and open locally): [Standard](artifacts/plots/eval_dashboard.html) · [Adversarial](artifacts/plots/eval_dashboard_adversarial.html)
 
 ## Repository Layout
 
